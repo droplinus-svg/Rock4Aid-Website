@@ -11,6 +11,11 @@ const jahre = await getTable('rueckblick_jahre', { order: 'reihenfolge.desc' });
 const u = await getTable('ueber_uns', { single: true });
 const abschnitte = (await getTable('ueber_uns_abschnitte', { order: 'reihenfolge.asc' }))
   .filter((a) => a.sichtbar !== false);
+// Fester Abschnitt am Ende: Hinweis auf die Ticket- und Kassensoftware (Link ohne nofollow, gleiches Fenster)
+abschnitte.push({
+  titel: 'Einlass und Kasse',
+  text: '<p>Den Einlass und die Kassen an Theke und Essensstand organisieren wir mit einer Software, die für das Rock4Aid-Festival entstanden ist. Inzwischen nutzen sie auch andere Vereine für <a href="https://verein-veranstaltung.de/">Kasse und Tickets bei ihren Veranstaltungen</a>.</p>',
+});
 const navi = [
   { id: 'start', label: u.nav_titel || 'Das Festival' },
   ...abschnitte.filter((a) => a.kurztitel).map((a) => ({ id: anker(a.kurztitel), label: a.kurztitel })),
