@@ -55,13 +55,13 @@ const logoBox = (sp) => LOGO_BOX[(sp.groesse || 'mittel').toLowerCase()] || LOGO
       {terminSichtbar && festivalDatum && <r4a-countdown class="hero-countdown" target={festivalDatum} aria-hidden="true"></r4a-countdown>}
     </section>
 
-    <section class="info-band" style="position:relative;background:#4b2e83;padding:1.9% 0 clamp(36px,5vw,80px);flex:0 0 auto">
+    <section class="info-band" style="position:relative;background:#4b2e83;padding:1.1% 0 clamp(22px,2.8vw,46px);flex:0 0 auto">
       <div class="ib-inner" style="margin:0 auto;padding:0 5.1%">
         <div class="ib-top">
           <p style="margin:0;font-family:'Archivo',sans-serif;font-weight:700;font-size:clamp(30px,4.6vw,66px);line-height:1.06;letter-spacing:0;color:#fff;white-space:pre-line;text-wrap:balance">{infoTitel}</p>
           {infoUntertitel && <p style="margin:clamp(6px,1vw,12px) 0 0;font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(18px,2.344vw,35px);line-height:1.17;letter-spacing:.063em;color:#fff;white-space:pre-line">{infoUntertitel}</p>}
         </div>
-        <div class="ib-claims" style="margin:1.7% 0 0;display:flex;flex-wrap:wrap;gap:clamp(18px,2.4vw,28px);align-items:flex-end;justify-content:space-between">
+        <div class="ib-claims" style="margin:1.0% 0 0;display:flex;flex-wrap:wrap;gap:clamp(18px,2.4vw,28px);align-items:flex-end;justify-content:space-between">
           <div style="flex:1 1 340px;min-width:260px">
             <p style="margin:0;font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(18px,2.344vw,35px);line-height:1.17;letter-spacing:.063em;color:#fff" set:html={claim1Html}></p>
             <p style="margin:0;font-family:'Archivo',sans-serif;font-weight:600;font-size:clamp(18px,2.344vw,35px);line-height:1.17;letter-spacing:.063em;color:#fff">{claim2}</p>
